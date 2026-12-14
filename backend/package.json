@@ -1,0 +1,13 @@
+{
+  "name": "videorag-backend",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "nodemon src/server.js",
+    "start": "node src/server.js",
+    "ingest": "node src/ingestion/ingest.js"
+  },
+  "dependencies": {
+    "openai": "^7.74.0"
+  }
+}
